@@ -121,7 +121,8 @@ public class InMemoryObsStore extends InMemoryDataStore implements IObsStore
         buf.putLong(obsKey.foiID);
         buf.putLong(obsKey.phenomenonTime.getEpochSecond());
         buf.putInt(obsKey.phenomenonTime.getNano());
-        return new BigInteger(buf.array(), 0, buf.position());
+    //        return new BigInteger(buf.array(), 0, buf.position());
+        return new BigInteger(buf.array());
     }
     
     
