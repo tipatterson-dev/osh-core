@@ -35,7 +35,7 @@ import java.util.function.Predicate;
  * @param <T> the published item type 
  * @date Feb 21, 2019
  */
-public class FilteredAsyncPublisher<T> extends SubmissionPublisher<T>
+public class FilteredAsyncPublisher<T> extends SubmissionPublisherRetroflow<T>
 {
     
     public FilteredAsyncPublisher(Executor executor, int maxBufferCapacity)
