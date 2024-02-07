@@ -85,7 +85,11 @@ public abstract class SmlFeatureAdapter<T extends DescribedObject> implements IS
     public AbstractGeometry getGeometry()
     {
         var sml = getFullDescription();
-        return sml != delegate.getGeometry() ? sml.getGeometry() : null;
+        if(sml == null) {
+            return null;
+        }else {
+            return sml != delegate.getGeometry() ? sml.getGeometry() : null;
+        }
     }
     
 
